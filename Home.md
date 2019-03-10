@@ -1,0 +1,3 @@
+Welcome to the measureDistance wiki!
+
+In this project, I created a distance measure script. It based on raspberry pi and HC-SR04 ultrasonic distance sensor.
